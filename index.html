@@ -17,6 +17,7 @@ dialog,#modalBody,#previewDialog,.preview-scroller,.preview-bar{background-color
 @media(max-width:700px){.workspace{display:block}.sidebar{height:auto;position:static;border-right:0;border-bottom:1px solid var(--line);padding:2px 9px 7px}.identity{padding:0}.identity img{height:38px}.sidebar nav{display:flex}.sidebar nav a{padding:5px 8px;font-size:12px}.side-bottom{display:none}.appbar{height:39px;padding:0 10px}#screen{padding:15px 10px}.metrics{gap:5px}.metric{padding:8px}.metric strong{font-size:20px}.metric small{font-size:9px}.catalog-cards{grid-template-columns:1fr 1fr;gap:7px}.catalog-card img{height:120px}.detail-layout{grid-template-columns:1fr}.pagehead{flex-wrap:wrap;align-items:flex-start;margin-bottom:15px}.table-controls{padding:9px}.table-controls select{width:108px;padding-inline:5px;font-size:11px}.quote-sheet{padding:12px}.preview-scroller{padding:10px}.quote-layout{grid-template-columns:minmax(94px,.65fr) minmax(0,1.6fr);gap:7px}}
 @media(max-width:600px){.layout{display:flex}.editor .panelhead{flex-wrap:wrap}.pagehead .btn{font-size:12px}.stage{height:330px}.product-art{width:min(90%,315px)}}
 @media print{body{background:#fff}.workspace,.signin,.preview-bar,.dialog-top,.toast,#modal{display:none!important}#previewDialog[open]{position:static;width:100%;max-width:none;max-height:none;border:0;box-shadow:none;margin:0;overflow:visible}.preview-scroller{padding:0}.quote-sheet{border:0;break-after:page}.quote-sheet:last-child{break-after:auto}.quote-sheet[hidden]{display:block!important}}
+.pricing-bar,.price-summary{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 13px;margin-bottom:12px}.pricing-bar small{display:block;color:var(--muted);font-size:11px}.pricing-actions{display:flex;align-items:center;gap:12px;font-size:12px;flex-wrap:wrap}.pricing-actions strong{margin-left:5px}.price-summary{margin:12px 0 0;align-items:stretch;flex-wrap:wrap;background:#fbfaf7;font-size:11px}.price-summary>div{flex:1 1 105px}.price-summary strong{display:block;font-size:14px;margin-top:3px;white-space:nowrap}.price-summary .total-price{color:#75500b}.quote-option-price{border-top:1px solid var(--line);margin-top:6px;padding-top:6px;line-height:1.55}.quote-option-price strong{font-size:11px}.quote-option-price span{color:#6a501e}.attachment,.printer-row{padding:10px 12px;background:#f7f6f2;border:1px solid var(--line);border-radius:8px;margin-bottom:8px;font-size:12px}.attachment{display:flex;align-items:center;justify-content:space-between;gap:8px}.printer-row p{margin:4px 0 0}.dialog-body fieldset{min-width:0;border:0;padding:0;margin:0}.preview-bar{flex-wrap:wrap}.quote-sheet .price-summary{margin-top:15px}.quote-sheet .proof-logo .external-mark{width:100%;height:100%;object-fit:contain}@media(max-width:600px){.pricing-bar{align-items:flex-start;flex-wrap:wrap}.dialog-body .form-grid{grid-template-columns:1fr}.preview-bar{padding-inline:10px}.preview-bar .btn{font-size:11px;padding:7px}.attachment{flex-wrap:wrap}}
 </style></head><body><div id="signIn" class="signin" hidden><main class="signin-card"><img src="data:image/png;base64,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" alt="FM Promo Store"><h1>Студио за брендирање</h1><p>Демонстративен пристап за тимот на FM.</p><form id="signInForm"><label class="form-label">Е-пошта<input value="demo@fmpromostore.mk" type="email" required></label><label class="form-label">Лозинка<input value="fm-demo" type="password" required></label><button class="btn primary full">Влези во демото</button></form></main></div>
 <div id="workspace" class="workspace">
  <aside class="sidebar">
@@ -47,7 +48,7 @@ dialog,#modalBody,#previewDialog,.preview-scroller,.preview-bar{background-color
    </section>
    <section id="editorPage" hidden>
     <div class="pagehead"><div><a class="back" href="#offers">← Сите понуди</a><h1 id="offerTitle"></h1><p><span id="clientCaption"></span> <span id="editorStatus"></span></p></div><div class="actions"><button id="openHistory" class="btn">Верзии</button><button id="save" class="btn" type="button">Зачувај нацрт</button><button id="preview" class="btn primary" type="button">Преглед на понуда</button></div></div>
-    <div id="workflow" class="workflow"></div>
+    <div id="workflow" class="workflow"></div><div id="pricingBar" class="pricing-bar"></div>
     <div class="layout">
 <aside class="panel products"><div class="panelhead"><h2>Производи</h2><span id="count" class="quiet"></span></div><div class="sidepad"><div id="products" class="list"></div><div class="sidefoot"><button id="catalog" class="btn small" type="button">＋ Додај производ</button></div></div></aside>
 <section class="panel editor" aria-label="Едитор за брендирање">
@@ -76,7 +77,7 @@ dialog,#modalBody,#previewDialog,.preview-scroller,.preview-bar{background-color
 <dialog id="previewDialog" aria-labelledby="previewTitle">
  <div class="dialog-top"><div><h2 id="previewTitle">Преглед на понуда</h2><p id="previewVersion" class="quiet"></p></div><button class="x" id="previewClose" aria-label="Затвори" type="button">×</button></div>
  <div class="preview-scroller" id="pages"></div>
- <div class="preview-bar"><div class="pager"><button id="previousPage" class="btn small" aria-label="Претходна страница">←</button><span id="pageCount"></span><button id="nextPage" class="btn small" aria-label="Следна страница">→</button></div><button id="downloadOffer" class="btn primary">Преземи PDF</button></div>
+ <div class="preview-bar"><div class="pager"><button id="previousPage" class="btn small" aria-label="Претходна страница">←</button><span id="pageCount"></span><button id="nextPage" class="btn small" aria-label="Следна страница">→</button></div><div class="actions"><button id="downloadOffer" class="btn">Преземи PDF</button><button id="sendFromPreview" class="btn primary">Прати понуда</button></div></div>
 </dialog>
 <div id="toast" class="toast" role="status" hidden></div>
 <script>"use strict";
@@ -138,13 +139,25 @@ function seedOffer(id,client,products,status){
   return {id,versions:[revision(client,products,status,choice)]};
 }
 const seeded = {clients:seedClients,offers:[
+  seedOffer("100006",seedClients[0],["shelter"],"draft"),
   seedOffer("100004",seedClients[0],["shelter","domingo"],"draft"),
   seedOffer("100003",seedClients[1],["montana","domingo"],"sent"),
   seedOffer("100002",seedClients[2],["shelter"],"approved"),
   seedOffer("100001",seedClients[0],["montana"],"printing")
 ]};
+const sampleVersion=seeded.offers[0].versions[0];
+sampleVersion.products[0].pricing={quantity:50,cost:420,markup:25,basis:0};
+sampleVersion.products[0].options[0].pricing={format:"a5",fee:120,setup:500,printer:75};
+sampleVersion.vat=18;
+seeded.offers[0].presentation=true;
 let db=seeded;
 try { const stored=JSON.parse(localStorage.getItem(storageKey)); if(stored?.clients?.length&&Array.isArray(stored.offers)) db=stored; } catch {}
+if(db!==seeded&&!db.offers.some(entry=>entry.id==="100006")) db.offers.unshift(seeded.offers[0]);
+if(db!==seeded&&db.offers.some(entry=>entry.id==="100006"&&!entry.presentation)&&!db.offers.some(entry=>entry.presentation)){
+  const sample=structuredClone(seeded.offers[0]);
+  sample.id=String(Math.max(100006,...db.offers.map(entry=>Number(entry.id)))+1);
+  db.offers.unshift(sample);
+}
 let offer=null, versionIndex=0, itemId=null, optionIndex=0, zoom=1, drag=null, pageIndex=0, timer;
 const currentVersion = () => offer.versions[versionIndex];
 const editable = () => currentVersion().status==="draft" && versionIndex===offer.versions.length-1;
@@ -398,7 +411,7 @@ function renderEditor(){
   const current=item();
   const step={draft:"Подготовка",sent:"Чека одобрување",approved:"Подготвена за печатница",printing:"Пакетот е подготвен"};
   let nextAction="";
-  if(canEdit) nextAction='<button class="btn small" id="sendDraft">Означи како испратена</button>';
+  if(canEdit) nextAction='<button class="btn small" id="sendDraft">Прати понуда</button>';
   if(ver.status==="sent") nextAction='<button class="btn small" id="approveOffer">Запиши одобрување</button>';
   if(ver.status==="approved"||ver.status==="printing") nextAction='<button class="btn small" id="packageOffer">Пакет за печатница</button>';
   if(!canEdit) nextAction+='<button class="btn small" id="newRevision">＋ Нова верзија</button>';
@@ -408,7 +421,8 @@ function renderEditor(){
   $("editorStatus").innerHTML=statusTag(ver.status);
   $("save").hidden=!canEdit;
   $("preview").disabled=!ver.products.length;
-  if($("sendDraft")) $("sendDraft").onclick=sendDraft;
+  updatePricingBar();
+  if($("sendDraft")) $("sendDraft").onclick=showSendOffer;
   if($("approveOffer")) $("approveOffer").onclick=approveOffer;
   if($("packageOffer")) $("packageOffer").onclick=packageOffer;
   if($("newRevision")) $("newRevision").onclick=newRevision;
@@ -470,17 +484,116 @@ function saveDraft(){
   currentVersion().date=new Date().toISOString();
   if(persist()) notify("Нацртот е зачуван во овој прелистувач.");
 }
-function sendDraft(){
-  const ver=currentVersion(), logo=logoOf(ver);
+const brandFormats = {small:"Мало лого",a5:"А5",a4:"А4",custom:"По мерка"};
+const moneyFormatter = new Intl.NumberFormat("mk-MK",{minimumFractionDigits:2,maximumFractionDigits:2});
+const money = cents => moneyFormatter.format(cents/100)+" ден.";
+const cents = amount => Math.round((Number(amount)||0)*100);
+function productPricing(entry){
+  return entry.pricing ?? {quantity:1,cost:0,markup:0,basis:0};
+}
+function optionPricing(option){
+  return option.pricing ?? {format:"custom",fee:0,setup:0,printer:0};
+}
+function linePricing(entry,index=productPricing(entry).basis){
+  const p=productPricing(entry);
+  const b=optionPricing(entry.options[index]??entry.options[0]);
+  const product=Math.round(cents(p.cost)*(1+p.markup/100));
+  const brand=cents(b.fee), setup=cents(b.setup);
+  const unit=product+brand;
+  return {quantity:p.quantity,product,brand,setup,unit,total:unit*p.quantity+setup,format:brandFormats[b.format],printer:cents(b.printer)};
+}
+function quoteTotals(ver){
+  const net=ver.products.reduce((sum,entry)=>sum+linePricing(entry).total,0);
+  const rate=ver.vat??0;
+  const tax=Math.round(net*rate/100);
+  return {net,rate,tax,total:net+tax};
+}
+function quoteSummary(ver){
+  const t=quoteTotals(ver);
+  return '<div class="price-summary"><div>Без ДДВ<strong>'+money(t.net)+'</strong></div><div>ДДВ ('+dimensions(t.rate)+'%)<strong>'+money(t.tax)+'</strong></div><div class="total-price">Вкупно<strong>'+money(t.total)+'</strong></div></div>';
+}
+function numericField(name,label,value,{max=1000000,min=0,step=".01"}={}){
+  return '<label class="form-label">'+label+'<input type="number" name="'+name+'" value="'+value+'" min="'+min+'" max="'+max+'" step="'+step+'" required></label>';
+}
+function updatePricingBar(){
+  const ver=currentVersion(), total=quoteTotals(ver);
+  $("pricingBar").innerHTML='<div><strong>Формирање на цена</strong><small>'+ (item()?'Тековен производ · '+catalog[itemId].name:'Додај производ за пресметка')+'</small></div>'+
+    '<div class="pricing-actions"><span>Вкупно за понудата <strong>'+money(total.total)+'</strong></span><button id="editPricing" class="btn small" '+(!item()?'disabled':'')+'>'+(editable()?'Уреди цени':'Види цени')+'</button></div>';
+  $("editPricing").onclick=showPricing;
+}
+function showPricing(){
+  const ver=currentVersion(), entry=item(), current=config(), p=productPricing(entry), b=optionPricing(current);
+  const formatChoices=Object.entries(brandFormats).map(([id,label])=>'<option value="'+id+'" '+(b.format===id?'selected':'')+'>'+label+'</option>').join("");
+  const optionChoices=entry.options.map((_,index)=>'<option value="'+index+'" '+(p.basis===index?'selected':'')+'>Опција '+(index+1)+'</option>').join("");
+  modal("Цени · "+catalog[itemId].name,'<form id="pricingForm"><p class="hint">Интерна пресметка за производот и брендирањето на Опција '+(optionIndex+1)+'. Цените се во денари.</p><fieldset '+(editable()?'':'disabled')+'><div class="form-grid">'+
+    numericField("quantity","Количина",p.quantity,{min:1,step:1})+numericField("cost","Набавна цена од PromoBest / парче",p.cost)+
+    numericField("markup","Маржа на набавна цена (%)",p.markup,{max:1000})+
+    '<label class="form-label">Опција вклучена во вкупната цена<select name="basis">'+optionChoices+'</select></label></div>'+
+    '<div class="form-grid"><label class="form-label">Формат на брендирање<select name="format">'+formatChoices+'</select></label>'+
+    numericField("fee","Продажна цена за брендирање / парче",b.fee)+numericField("setup","Подготовка · еднократно",b.setup)+
+    numericField("printer","Договорена цена со печатница / парче",b.printer)+numericField("vat","ДДВ за цела понуда (%)",ver.vat??0,{max:100})+
+    '</div></fieldset><div class="price-summary" id="pricingLive"></div>'+(editable()?'<div class="form-footer"><button class="btn primary">Зачувај цени</button></div>':'')+'</form>');
+  const form=$("pricingForm");
+  function draftValues(){
+    const fields=form.elements;
+    const amount=name=>fields.namedItem(name).valueAsNumber||0;
+    return {product:{quantity:Math.max(1,amount("quantity")),cost:amount("cost"),markup:amount("markup"),basis:Number(fields.basis.value)},
+      option:{format:fields.format.value,fee:amount("fee"),setup:amount("setup"),printer:amount("printer")},vat:amount("vat")};
+  }
+  function live(){
+    const data=draftValues();
+    const preview={...entry,pricing:data.product,options:entry.options.map((o,i)=>i===optionIndex?{...o,pricing:data.option}:o)};
+    const price=linePricing(preview,optionIndex);
+    $("pricingLive").innerHTML='<div>Продажна цена на производ<strong>'+money(price.product)+'</strong></div><div>Со брендирање / парче<strong>'+money(price.unit)+'</strong></div><div class="total-price">Опција '+(optionIndex+1)+' без ДДВ<strong>'+money(price.total)+'</strong></div>';
+  }
+  form.oninput=live;
+  live();
+  form.onsubmit=event=>{
+    event.preventDefault();
+    if(!editable())return;
+    const data=draftValues();
+    entry.pricing=data.product;current.pricing=data.option;ver.vat=data.vat;
+    persist();$("modal").close();updatePricingBar();notify("Цените се зачувани.");
+  };
+}
+function optionPriceHtml(entry,index){
+  const p=linePricing(entry,index);
+  return '<div class="quote-option-price">'+safe(p.format)+' · '+money(p.product)+' производ + '+money(p.brand)+' брендирање / парче<br><strong>'+p.quantity+' × '+money(p.unit)+(p.setup?' + '+money(p.setup)+' подготовка':'')+' = '+money(p.total)+'</strong>'+
+    (index===productPricing(entry).basis?'<br><span>Вклучено во вкупната цена</span>':'<br><span>Алтернативна опција</span>')+'</div>';
+}
+function showSendOffer(){
+  const ver=currentVersion(),logo=logoOf(ver);
   if(!ver.products.length||!logo||(!logo.demo&&!logo.preview)){notify("Додај производ и лого со преглед.");return;}
   if(ver.products.some(p=>p.options.some(c=>!valid(c,catalog[p.id].zones[c.zone],logo)))){notify("Провери ги опциите што излегуваат од зоната за печат.");return;}
-  ver.clientName=nameOf(ver);ver.status="sent";persist();renderEditor();
-  notify("Статусот е „Испратена“. Во демото не се испраќа е-пошта.");
+  const number=offer.id,index=versionIndex, filename="FM-"+number+"-v"+(index+1)+".pdf";
+  if($("previewDialog").open)$("previewDialog").close();
+  const message="Здраво,\n\nВо прилог ви ја испраќаме понудата #"+number+" со преглед на брендирањето. Кажете ни која опција ја одобрувате.\n\nПоздрав,\nFM Promo Store";
+  modal("Прати понуда",'<form id="sendForm"><p class="hint">Демо испраќање. Вистинската е-пошта ќе се активира преку Resend.</p>'+
+    '<label class="form-label">Примач<input name="email" type="email" required value="'+safe(findClient(ver.clientId)?.email)+'"></label>'+
+    '<label class="form-label">Предмет<input name="subject" required value="FM Promo Store · Понуда #'+number+'"></label>'+
+    '<label class="form-label">Порака<textarea name="message" rows="6" required>'+safe(message)+'</textarea></label>'+
+    '<div class="attachment"><span>PDF во прилог · '+filename+'</span><button type="button" class="btn small" id="sendAttachment">Преземи PDF</button></div>'+
+    quoteSummary(ver)+'<div class="form-footer"><button class="btn primary">Симулирај испраќање</button></div></form>');
+  $("sendAttachment").onclick=async event=>{
+    const button=event.currentTarget;button.disabled=true;
+    try{download(new Blob([await offerPdf(ver,number,index)],{type:"application/pdf"}),filename);}
+    catch{notify("PDF-от не може да се генерира.");}
+    finally{button.disabled=false;}
+  };
+  $("sendForm").onsubmit=event=>{
+    event.preventDefault();
+    const fields=new FormData(event.target);
+    ver.emailDraft={to:fields.get("email"),subject:fields.get("subject"),message:fields.get("message"),attachment:filename};
+    ver.clientName=nameOf(ver);ver.status="sent";
+    persist();$("modal").close();renderEditor();
+    notify("Испраќањето е симулирано. Понудата е означена како испратена.");
+  };
 }
+
 function approveOffer(){
   const ver=currentVersion();
   modal("Запиши одобрување",'<form id="approvalForm"><p class="hint">Потврди која опција ја одобрил клиентот за секој производ.</p>'+
-    ver.products.map(entry=>'<fieldset class="approval-choice"><legend>'+catalog[entry.id].name+'</legend>'+entry.options.map((c,index)=>'<label><input type="radio" name="'+entry.id+'" value="'+index+'" required '+(entry.options.length===1?"checked":"")+'> Опција '+(index+1)+' · '+dimensions(c.width)+' mm</label>').join("")+'</fieldset>').join("")+
+    ver.products.map(entry=>'<fieldset class="approval-choice"><legend>'+catalog[entry.id].name+'</legend>'+entry.options.map((c,index)=>'<label><input type="radio" name="'+entry.id+'" value="'+index+'" required '+(entry.options.length===1?"checked":"")+'> Опција '+(index+1)+' · '+dimensions(c.width)+' mm · '+money(linePricing(entry,index).total)+' без ДДВ</label>').join("")+'</fieldset>').join("")+
     '<div class="form-footer"><button class="btn primary">Потврди одобрување</button></div></form>');
   $("approvalForm").onsubmit=event=>{
     event.preventDefault();ver.choice=Object.fromEntries([...new FormData(event.target)].map(([id,choice])=>[id,Number(choice)]));
@@ -490,7 +603,7 @@ function approveOffer(){
 function newRevision(){
   const previous=currentVersion();
   const next=structuredClone(previous);
-  next.status="draft";next.clientName="";next.choice={};next.date=new Date().toISOString();
+  next.status="draft";next.clientName="";next.choice={};delete next.emailDraft;next.date=new Date().toISOString();
   offer.versions.push(next);versionIndex=offer.versions.length-1;
   persist();renderEditor();notify("Креирана е верзија v"+(versionIndex+1)+".");
 }
@@ -509,8 +622,8 @@ function sheetHtml(entry,ver,index){
       const z=product.zones[c.zone], b=placement(c,z,logo);
       const style=Object.entries(b).map(([key,value])=>key+":"+value+"%").join(";");
       return '<section class="quote-opt"><div class="proof-picture"><img src="'+assets[entry.id]+'" alt="'+product.name+'"><div class="proof-logo" style="'+style+'">'+markHtml(logo)+'</div></div><div class="quote-opt-text"><strong>Опција '+(i+1)+'</strong><br>'+safe(z.name)+'<br>'+z.method+' · '+dimensions(c.width)+' × '+dimensions(logoHeight(c,logo))+' mm'+
-        (c.note?'<br>'+safe(c.note):"")+(valid(c,z,logo)?"":'<br><span style="color:#9d342a">Надвор од зоната</span>')+'</div></section>';
-    }).join("")+'</div></div><div class="quote-foot"><span>Одобрување од клиентот ____________________</span><span>'+ (index+1)+' / '+ver.products.length+'</span></div></article>';
+        (c.note?'<br>'+safe(c.note):"")+(valid(c,z,logo)?"":'<br><span style="color:#9d342a">Надвор од зоната</span>')+optionPriceHtml(entry,i)+'</div></section>';
+    }).join("")+'</div></div>'+quoteSummary(ver)+'<div class="quote-foot"><span>Одобрување од клиентот ____________________</span><span>'+ (index+1)+' / '+ver.products.length+'</span></div></article>';
 }
 function updatePreview(){
   const ver=currentVersion();
@@ -520,31 +633,67 @@ function updatePreview(){
   $("previousPage").disabled=pageIndex===0;
   $("nextPage").disabled=pageIndex===ver.products.length-1;
   $("pages").scrollTop=0;
+  $("sendFromPreview").hidden=!editable();
 }
 function showPreview(){pageIndex=0;updatePreview();$("previewDialog").showModal();}
+function printerLine(entry,ver){
+  const index=ver.choice[entry.id], p=catalog[entry.id], c=entry.options[index], logo=logoOf(ver);
+  const z=p.zones[c.zone], price=linePricing(entry,index);
+  return {entry,index,p,c,z,price,height:logoHeight(c,logo)};
+}
+function printSpec(ver,number,index){
+  return ["FM Promo Store · Спецификација за печатница","Понуда #"+number+" · v"+(index+1),
+    ...ver.products.map(entry=>{
+      const {index,p,c,z,price,height}=printerLine(entry,ver);
+      return [
+        p.name+" · "+p.code+" · "+p.color+" · "+price.quantity+" парчиња",
+        "Одобрена опција "+(index+1)+" · "+price.format+" · "+z.method,
+        "Зона "+z.name+" · "+z.view,
+        "Лого "+dimensions(c.width)+" × "+dimensions(height)+" mm",
+        "Центар од горен лев агол на зоната · X "+dimensions(c.x)+" mm · Y "+dimensions(c.y)+" mm",
+        "Договорена цена за брендирање "+money(price.printer)+" / парче · Вкупно "+money(price.printer*price.quantity),
+        c.note
+      ].filter(Boolean).join("\n");
+    })].join("\n\n");
+}
+function vectorProductionPdf(logo,width,height){
+  const points=marks[logo.id].flat();
+  const minX=Math.min(...points.map(point=>point[0])), maxX=Math.max(...points.map(point=>point[0]));
+  const minY=Math.min(...points.map(point=>point[1])), maxY=Math.max(...points.map(point=>point[1]));
+  const w=width*72/25.4, h=height*72/25.4;
+  const scaleX=w/(maxX-minX), scaleY=h/(maxY-minY);
+  const content=vectorMark(logo,-minX*scaleX,(maxY-50)*scaleY,100*scaleX,50*scaleY,false);
+  return pdfDocument(["<< /Type /Catalog /Pages 2 0 R >>","<< /Type /Pages /Count 1 /Kids [3 0 R] >>","<< /Type /Page /Parent 2 0 R /MediaBox [0 0 "+w.toFixed(4)+" "+h.toFixed(4)+"] /Resources << >> /Contents 4 0 R >>",stream(encode(content))]);
+}
 function packageOffer(){
-  const ver=currentVersion(),logo=logoOf(ver);
-  const selected=ver.products.map(p=>'<li>'+catalog[p.id].name+' · Опција '+(ver.choice[p.id]+1)+'</li>').join("");
-  modal("Пакет за печатница",'<p class="hint">Понуда #'+offer.id+' · v'+(versionIndex+1)+'</p><p>Одобрени опции</p><ul>'+selected+'</ul><p>ZIP пакетот ги содржи истиот PDF, оригиналното лого и списокот на одобрени опции.</p>'+
-    (logo?.demo?'<div class="form-footer"><button class="btn primary" id="downloadPackage">Преземи демо ZIP</button></div>':'<p class="warning">За прикачен фајл е потребна проверка на векторот во продукциската верзија. Демо ZIP е достапен со пример лого.</p>'));
-  if($("downloadPackage")) $("downloadPackage").onclick=async()=>{
-    const button=$("downloadPackage"), downloadingId=offer.id, downloadingIndex=versionIndex;
-    button.disabled=true;
-    try {
-      const pdf=await offerPdf(ver,downloadingId,downloadingIndex);
-      const note="Понуда #"+downloadingId+" · v"+(downloadingIndex+1)+"\n"+ver.products.map(p=>{
-        const c=p.options[ver.choice[p.id]],z=catalog[p.id].zones[c.zone];
-        return catalog[p.id].name+" · Опција "+(ver.choice[p.id]+1)+" · "+z.name+" · "+c.width+" × "+logoHeight(c,logo)+" mm";
-      }).join("\n");
-      const name="FM-"+downloadingId+"-v"+(downloadingIndex+1);
-      download(zipFiles([[name+".pdf",pdf],[logo.name,originalLogoPdf(logo)],["Odobreni-opcii.txt",encode(note)]]),name+"-pecatnica.zip");
+  const ver=currentVersion(),logo=logoOf(ver), number=offer.id,index=versionIndex;
+  const selected=ver.products.map(entry=>{
+    const {p,c,z,price,height,index}=printerLine(entry,ver);
+    return '<div class="printer-row"><strong>'+p.name+' · '+p.code+'</strong><p>'+price.quantity+' парчиња · Опција '+(index+1)+' · '+price.format+' · '+z.method+'</p><p>'+z.name+' · '+dimensions(c.width)+' × '+dimensions(height)+' mm · позиција X '+dimensions(c.x)+' / Y '+dimensions(c.y)+' mm</p><p>Печатница '+money(price.printer)+' / парче · '+money(price.printer*price.quantity)+' вкупно</p></div>';
+  }).join("");
+  modal("Пакет за печатница",'<p class="hint">Понуда #'+number+' · v'+(index+1)+' · Одобрени опции</p>'+selected+
+    '<p class="attachment">Во ZIP · одобрени мокапи во PDF, спецификација, оригинално лого и демо векторски PDF 1:1 по производ.</p>'+
+    (logo?.demo?'<div class="form-footer"><button class="btn primary" id="downloadPackage">Преземи демо ZIP</button></div>':'<p class="warning">Пакетот е достапен со пример векторско лого. Прикачените логоа бараат продукциска проверка на векторот.</p>'));
+  const downloadButton=$("downloadPackage");
+  if(!downloadButton)return;
+  downloadButton.onclick=async()=>{
+    downloadButton.disabled=true;
+    try{
+      const pdf=await offerPdf(ver,number,index,true);
+      const name="FM-"+number+"-v"+(index+1);
+      const production=ver.products.map(entry=>{
+        const {p,c,height}=printerLine(entry,ver);
+        return [p.code+"-1to1.pdf",vectorProductionPdf(logo,c.width,height)];
+      });
+      download(zipFiles([[name+"-mokapi.pdf",pdf],[logo.name,originalLogoPdf(logo)],["Specifikacija.txt",encode(printSpec(ver,number,index))],...production]),name+"-pecatnica.zip");
       ver.status="printing";persist();
-      if(offer?.id===downloadingId&&document.getElementById("editorPage").hidden===false)renderEditor();
+      if(offer?.id===number&&!$("editorPage").hidden)renderEditor();
       notify("Демо пакетот е преземен.");
-    } catch {notify("Пакетот не може да се генерира.");}
-    finally{button.disabled=false;}
+    }catch{notify("Пакетот не може да се генерира.");}
+    finally{downloadButton.disabled=false;}
   };
 }
+
 const encode = text => new TextEncoder().encode(text);
 function concat(chunks){
   const output=new Uint8Array(chunks.reduce((size,chunk)=>size+chunk.length,0));let offset=0;
@@ -585,7 +734,7 @@ function writeCanvasText(ctx,message,x,y,{size=15,bold=false,color="#24262b",max
   ctx.fillStyle=color;ctx.font=(bold?"700 ":"400 ")+size+"px Arial, sans-serif";
   ctx.fillText(message,x,y,max);
 }
-async function offerPdf(ver,number,index){
+async function offerPdf(ver,number,index,forPrint=false){
   const cover=await imageFrom(assets.brand), logo=logoOf(ver);
   const optionalPreview=logo&&!logo.demo&&logo.preview?await imageFrom(logo.preview):null;
   const coverWidth=595,coverHeight=842, scale=2;
@@ -597,7 +746,7 @@ async function offerPdf(ver,number,index){
     ctx.scale(scale,scale);ctx.fillStyle="#fff";ctx.fillRect(0,0,coverWidth,coverHeight);
     ctx.drawImage(cover,28,22,85,85);
     const text=(message,x,y,options)=>writeCanvasText(ctx,message,x,y,options);
-    text("Понуда #"+number,282,65,{bold:true,size:28,max:280});
+    text((forPrint?"Печатница · #":"Понуда #")+number,282,65,{bold:true,size:28,max:280});
     text("Верзија "+(index+1)+"  ·  "+formatDate(ver.date),284,89,{size:12,color:"#64666c"});
     ctx.fillStyle="#ffb329";ctx.fillRect(35,114,525,2);
     text(p.name,35,159,{bold:true,size:25});
@@ -607,8 +756,9 @@ async function offerPdf(ver,number,index){
       text(value,35,241+i*49,{size:15,bold:true,max:137});
     });
     let vector="";
-    for(const [option,c] of entry.options.entries()){
-      const z=p.zones[c.zone], cardWidth=entry.options.length===1?340:167, x=186+option*(cardWidth+7), y=190, size=entry.options.length===1?280:157;
+    const shown=forPrint?[[ver.choice[entry.id],entry.options[ver.choice[entry.id]]]]:[...entry.options.entries()];
+    for(const [column,[option,c]] of shown.entries()){
+      const z=p.zones[c.zone], cardWidth=shown.length===1?340:167, x=186+column*(cardWidth+7), y=190, size=shown.length===1?280:157;
       const px=x+(cardWidth-size)/2, py=y+7;
       ctx.strokeStyle="#e6e6df";ctx.strokeRect(x,y,cardWidth,size+153);ctx.drawImage(picture,px,py,size,size);
       const b=placement(c,z,logo);
@@ -622,9 +772,24 @@ async function offerPdf(ver,number,index){
       text(dimensions(c.width)+" × "+dimensions(logoHeight(c,logo))+" mm",x+10,baseline+64,{bold:true,size:14,max});
       if(c.note)text(c.note,x+10,baseline+83,{size:10,max});
       if(!valid(c,z,logo))text("Надвор од зоната",x+10,baseline+101,{size:10,color:"#9d342a",max});
+      const price=linePricing(entry,option);
+      if(forPrint){
+        text(price.quantity+" парчиња · "+price.format+" · "+money(price.printer)+" / парче",x+10,baseline+103,{size:10,max});
+        text("Центар X "+dimensions(c.x)+" / Y "+dimensions(c.y)+" mm од горниот лев агол",x+10,baseline+119,{size:9,max});
+      }else{
+        text(price.format+" · "+price.quantity+" × "+money(price.unit),x+10,baseline+112,{size:10,max});
+        text(money(price.product)+" производ + "+money(price.brand)+" брендирање / парче",x+10,baseline+127,{size:9,max});
+        text((price.setup?money(price.setup)+" подготовка · ":"")+money(price.total)+" без ДДВ",x+10,baseline+142,{size:9,max});
+        text(option===productPricing(entry).basis?"Вклучено во вкупната цена":"Алтернативна опција",x+10,baseline+157,{size:9,max});
+      }
+    }
+    if(!forPrint){
+      const totals=quoteTotals(ver);
+      text("Без ДДВ "+money(totals.net)+"   ·   ДДВ ("+dimensions(totals.rate)+"%) "+money(totals.tax),35,690,{size:12});
+      text("Вкупно за понудата "+money(totals.total),35,713,{size:17,bold:true});
     }
     ctx.fillStyle="#dadad3";ctx.fillRect(35,736,525,1);
-    text("Одобрување од клиентот  ___________________________",35,763,{size:12});
+    text(forPrint?"Демо спецификација за одобрениот мокап":"Одобрување од клиентот  ___________________________",35,763,{size:12});
     text("Демонстративна понуда",35,804,{size:9,color:"#64666c"});
     text((pageIndex+1)+" / "+ver.products.length,530,804,{size:10,max:40});
     const image=stream(binary(canvas.toDataURL("image/jpeg",.93)),"/Type /XObject /Subtype /Image /Width "+canvas.width+" /Height "+canvas.height+" /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode");
@@ -694,6 +859,7 @@ $("clientSearch").oninput=renderClients;$("productSearch").oninput=renderCatalog
 $("catalogCards").onclick=event=>{const button=event.target.closest("[data-new-product]");if(button)newOfferForm(undefined,button.dataset.newProduct);};
 $("newOffer").onclick=()=>newOfferForm();$("newClient").onclick=()=>clientForm();$("importClients").onclick=importForm;
 $("openHistory").onclick=showHistory;$("modalClose").onclick=()=>$("modal").close();$("previewClose").onclick=()=>$("previewDialog").close();
+$("sendFromPreview").onclick=showSendOffer;
 $("catalog").onclick=showCatalogPicker;$("preview").onclick=showPreview;$("save").onclick=saveDraft;
 $("previousPage").onclick=()=>{pageIndex--;updatePreview();};$("nextPage").onclick=()=>{pageIndex++;updatePreview();};
 $("downloadOffer").onclick=async()=>{
@@ -741,7 +907,7 @@ $("optionB").onclick=()=>{
   if(!item().options[1]) item().options.push({...first,width:Math.max(5,Math.round(first.width*.75))});
   optionIndex=1;renderEditor();
 };
-$("removeOption").onclick=()=>{item().options.pop();optionIndex=0;renderEditor();};
+$("removeOption").onclick=()=>{item().options.pop();if(item().pricing)item().pricing.basis=0;optionIndex=0;renderEditor();};
 $("removeProduct").onclick=()=>{
   const ver=currentVersion();
   ver.products=ver.products.filter(entry=>entry.id!==itemId);itemId=ver.products[0]?.id;optionIndex=0;renderEditor();
